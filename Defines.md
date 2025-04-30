@@ -1,6 +1,4 @@
-# Defines
-
-## Main
+# Main
 ```c
 #define TWM_IMPLEMENTATION
 #define TWM_WIN32
@@ -10,7 +8,7 @@
 #define TWM_VULKAN
 ```
 
-## Position and Size
+# Position and Size
 
 ```c
 #define TWM_CENTER INT_MIN + 0

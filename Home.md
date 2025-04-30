@@ -1,3 +1,5 @@
 # Welcome to the Tiny Window Manager wiki!
 
-## [Documentation](documentation)
+## [Defines](defines)
+## [Types](types)
+## [Functions](functions)

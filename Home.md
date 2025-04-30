@@ -1,1 +1,3 @@
-Welcome to the tinywm wiki!
+# Welcome to the tinywm wiki!
+
+## [Documentation](#Documentation)

@@ -1,5 +1,3 @@
-## Functions
-
 ```c
 int twm_init();
 

@@ -1,3 +1,3 @@
-# Welcome to the tinywm wiki!
+# Welcome to the Tiny Window Manager wiki!
 
 ## [Documentation](documentation)

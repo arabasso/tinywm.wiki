@@ -14,8 +14,14 @@ typedef Window twm_window;
 
 ### Cocoa
 
-```c
+#### C++
+```cpp
 typedef NS::Window * twm_window;
+```
+
+#### Objective-C
+```c
+typedef NSWindow * twm_window;
 ```
 
 ## Structs and Enums
